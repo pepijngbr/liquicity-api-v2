@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "chai": "^4.3.7",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "log4js": "^6.9.1",
+    "mongodb": "4.13",
+    "supertest": "^6.3.3"
+  }
+}

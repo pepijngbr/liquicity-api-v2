@@ -1,0 +1,1547 @@
+[
+  {
+    "_id": {
+      "$oid": "642c4993cd16bcafc6357701"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df823",
+    "title": "Time",
+    "duration": "4:15",
+    "releaseDate": "2023-03-17"
+  },
+  {
+    "_id": {
+      "$oid": "642c49a7cd16bcafc6357702"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df823",
+    "title": "Forever",
+    "duration": "4:59",
+    "releaseDate": "2018-11-19"
+  },
+  {
+    "_id": {
+      "$oid": "642c49b9cd16bcafc6357703"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df823",
+    "title": "Elevate",
+    "duration": "3:48",
+    "releaseDate": "2022-09-14"
+  },
+  {
+    "_id": {
+      "$oid": "642c49e3cd16bcafc6357705"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df823",
+    "title": "Tomorrow",
+    "duration": "3:36",
+    "releaseDate": "2021-11-26"
+  },
+  {
+    "_id": {
+      "$oid": "642db680e2acd5ad7df192fb"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Our Love Will Grow",
+    "duration": "4:43",
+    "releaseDate": "2021-05-14"
+  },
+  {
+    "_id": {
+      "$oid": "642db70be2acd5ad7df192fc"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df835",
+    "title": "New Horizon",
+    "duration": "4:00",
+    "releaseDate": "2020-07-23"
+  },
+  {
+    "_id": {
+      "$oid": "642db730e2acd5ad7df192fd"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df835",
+    "title": "New Horizon (SØL Remix)",
+    "duration": "3:26",
+    "releaseDate": "2022-02-10"
+  },
+  {
+    "_id": {
+      "$oid": "642db79fe2acd5ad7df192fe"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df830",
+    "title": "Enemy Brain",
+    "duration": "4:11",
+    "releaseDate": "2022-07-09"
+  },
+  {
+    "_id": {
+      "$oid": "642db7dfe2acd5ad7df192ff"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Doo Da Dub",
+    "duration": "4:30",
+    "releaseDate": "2022-05-27"
+  },
+  {
+    "_id": {
+      "$oid": "642db844e2acd5ad7df19300"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Colours",
+    "duration": "4:34",
+    "releaseDate": "2019-07-10"
+  },
+  {
+    "_id": {
+      "$oid": "642db870e2acd5ad7df19301"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Colours (Feint remix)",
+    "duration": "3:23",
+    "releaseDate": "2022-11-11"
+  },
+  {
+    "_id": {
+      "$oid": "642db8bee2acd5ad7df19302"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Coming Down",
+    "duration": "4:32",
+    "releaseDate": "2019-02-25"
+  },
+  {
+    "_id": {
+      "$oid": "642db8dce2acd5ad7df19303"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Coming Down (Etherwood remix)",
+    "duration": "4:51",
+    "releaseDate": "2022-09-23"
+  },
+  {
+    "_id": {
+      "$oid": "642db945e2acd5ad7df19304"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Go",
+    "duration": "4:08",
+    "releaseDate": "2019-02-25"
+  },
+  {
+    "_id": {
+      "$oid": "642db966e2acd5ad7df19305"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Go (Technimatic Remix)",
+    "duration": "4:31",
+    "releaseDate": "2022-10-22"
+  },
+  {
+    "_id": {
+      "$oid": "642db9bfe2acd5ad7df19308"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Still In Love",
+    "duration": "4:12",
+    "releaseDate": "2019-07-12"
+  },
+  {
+    "_id": {
+      "$oid": "642db9d4e2acd5ad7df19309"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Still In Love (S.P.Y. remix)",
+    "duration": "5:17",
+    "releaseDate": "2022-12-02"
+  },
+  {
+    "_id": {
+      "$oid": "642dc5ca416774f324637746"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df827",
+    "title": "Cluster Patrol",
+    "duration": "4:26",
+    "releaseDate": "2022-04-15"
+  },
+  {
+    "_id": {
+      "$oid": "642dc5e9416774f324637747"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df827",
+    "title": "Station Six",
+    "duration": "5:00",
+    "releaseDate": "2017-11-28"
+  },
+  {
+    "_id": {
+      "$oid": "642dc60a416774f324637748"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df827",
+    "title": "No Air",
+    "duration": "3:38",
+    "releaseDate": "2014-05-21"
+  },
+  {
+    "_id": {
+      "$oid": "642dc632416774f324637749"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df827",
+    "title": "In The Shadows",
+    "duration": "4:19",
+    "releaseDate": "2017-10-30"
+  },
+  {
+    "_id": {
+      "$oid": "642dc6a0416774f32463774a"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Never Go Back",
+    "duration": "4:07",
+    "releaseDate": "2022-10-28"
+  },
+  {
+    "_id": {
+      "$oid": "642dc6da416774f32463774b"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df828",
+    "title": "Keeping Yourself Warm",
+    "duration": "5:18",
+    "releaseDate": "2021-08-16"
+  },
+  {
+    "_id": {
+      "$oid": "642dc6f7416774f32463774c"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df828",
+    "title": "Keeping Yourself Warm (VIP)",
+    "duration": "5:21",
+    "releaseDate": "2022-07-12"
+  },
+  {
+    "_id": {
+      "$oid": "642dc77d416774f32463774d"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df824",
+    "title": "Only Us",
+    "duration": "4:55",
+    "releaseDate": "2022-01-28"
+  },
+  {
+    "_id": {
+      "$oid": "642dc7b9416774f32463774e"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Bringing Me Down (Boxplot remix)",
+    "duration": "5:11",
+    "releaseDate": "2023-03-28"
+  },
+  {
+    "_id": {
+      "$oid": "642dc7f6ad291c887a8c0812"
+    },
+    "artist_id": [
+      "64233cb4bb6e1453cd1df834",
+      "64233cb4bb6e1453cd1df824"
+    ],
+    "title": "Bringing Me Down (Boxplot remix)",
+    "duration": "5:11",
+    "releaseDate": "2023-03-28"
+  },
+  {
+    "_id": {
+      "$oid": "642dca95ad291c887a8c0813"
+    },
+    "artist_id": [
+      "64233cb4bb6e1453cd1df840",
+      "64233cb4bb6e1453cd1df835"
+    ],
+    "title": "Find A Way",
+    "duration": "4:24",
+    "releaseDate": "2022-10-24"
+  },
+  {
+    "_id": {
+      "$oid": "642e94f4dd1025820911a413"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Free",
+    "duration": "5:12",
+    "releaseDate": "2023-03-27"
+  },
+  {
+    "_id": {
+      "$oid": "642e9528dd1025820911a414"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "All The Way (ft. Rose)",
+    "duration": "4:41",
+    "releaseDate": "2021-11-12"
+  },
+  {
+    "_id": {
+      "$oid": "642eabbacbf0aa27a9f1ed4f"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "The Distance",
+    "duration": "3:45",
+    "releaseDate": "2023-02-24"
+  },
+  {
+    "_id": {
+      "$oid": "642eb0f7cbf0aa27a9f1ed50"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df838",
+    "title": "When You're Ready",
+    "duration": "4:41",
+    "releaseDate": "2014-05-24"
+  },
+  {
+    "_id": {
+      "$oid": "642ebbd5cbf0aa27a9f1ed51"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df829",
+    "title": "Time Bomb (feat. Veela)",
+    "duration": "3:31",
+    "releaseDate": "2012-04-22"
+  },
+  {
+    "_id": {
+      "$oid": "642ebbeccbf0aa27a9f1ed52"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df829",
+    "title": "Vision Driver",
+    "duration": "4:02",
+    "releaseDate": "2011-04-30"
+  },
+  {
+    "_id": {
+      "$oid": "642ebc06cbf0aa27a9f1ed53"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df829",
+    "title": "Vagrant (feat. Veela)",
+    "duration": "2:40",
+    "releaseDate": "2015-09-08"
+  },
+  {
+    "_id": {
+      "$oid": "642ebc2dcbf0aa27a9f1ed54"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df829",
+    "title": "Feint & Boxplot - Heartstrings",
+    "duration": "4:55",
+    "releaseDate": "2022-03-20"
+  },
+  {
+    "_id": {
+      "$oid": "6435a758ca8be8b1c3aedf5a"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df824",
+    "title": "Tramontane",
+    "duration": "4:42",
+    "releaseDate": "2017-10-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435a87bca8be8b1c3aedf5b"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df824",
+    "title": "Human Again",
+    "duration": "11:14",
+    "releaseDate": "2022-06-12"
+  },
+  {
+    "_id": {
+      "$oid": "6435a8d8ca8be8b1c3aedf5c"
+    },
+    "artist_id": "642e9647cdf80ffb4d8905fc",
+    "title": "Whatever I Do",
+    "duration": "3:27",
+    "releaseDate": "2015-09-21"
+  },
+  {
+    "_id": {
+      "$oid": "6435a8ebca8be8b1c3aedf5d"
+    },
+    "artist_id": "642e9647cdf80ffb4d8905fc",
+    "title": "Made Me Feel",
+    "duration": "3:44",
+    "releaseDate": "2015-05-11"
+  },
+  {
+    "_id": {
+      "$oid": "6435a905ca8be8b1c3aedf5e"
+    },
+    "artist_id": "642e9647cdf80ffb4d8905fc",
+    "title": "One Day",
+    "duration": "3:57",
+    "releaseDate": "2018-08-16"
+  },
+  {
+    "_id": {
+      "$oid": "6435a93eca8be8b1c3aedf5f"
+    },
+    "artist_id": "642e9647cdf80ffb4d8905fc",
+    "title": "Here",
+    "duration": "3:37",
+    "releaseDate": "2018-08-17"
+  },
+  {
+    "_id": {
+      "$oid": "6435a957ca8be8b1c3aedf60"
+    },
+    "artist_id": "642e9647cdf80ffb4d8905fc",
+    "title": "Feeling (Piece of U)",
+    "duration": "3:38",
+    "releaseDate": "2016-06-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435a996ca8be8b1c3aedf61"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df825",
+    "title": "Kaleidoscope",
+    "duration": "4:29",
+    "releaseDate": "2017-02-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435a9a3ca8be8b1c3aedf62"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df825",
+    "title": "Hydra",
+    "duration": "4:30",
+    "releaseDate": "2022-06-21"
+  },
+  {
+    "_id": {
+      "$oid": "6435a9beca8be8b1c3aedf63"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df825",
+    "title": "White Flag VIP",
+    "duration": "4:31",
+    "releaseDate": "2016-05-20"
+  },
+  {
+    "_id": {
+      "$oid": "6435a9d8ca8be8b1c3aedf64"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df825",
+    "title": "Ascend",
+    "duration": "4:36",
+    "releaseDate": "2022-05-06"
+  },
+  {
+    "_id": {
+      "$oid": "6435aa23ca8be8b1c3aedf65"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df826",
+    "title": "Inner City",
+    "duration": "3:42",
+    "releaseDate": "2012-04-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435aa45ca8be8b1c3aedf66"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df826",
+    "title": "Freefall (ft. LaMeduza)",
+    "duration": "4:51",
+    "releaseDate": "2020-02-07"
+  },
+  {
+    "_id": {
+      "$oid": "6435aa5dca8be8b1c3aedf67"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df826",
+    "title": "Mixed Emotion",
+    "duration": "4:29",
+    "releaseDate": "2014-05-13"
+  },
+  {
+    "_id": {
+      "$oid": "6435aaaaca8be8b1c3aedf68"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df830",
+    "title": "Don't Care Crown (Extended Mix)",
+    "duration": "4:08",
+    "releaseDate": "2020-08-28"
+  },
+  {
+    "_id": {
+      "$oid": "6435aabfca8be8b1c3aedf69"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df830",
+    "title": "Knowhow",
+    "duration": "4:29",
+    "releaseDate": "2017-01-18"
+  },
+  {
+    "_id": {
+      "$oid": "6435aac9ca8be8b1c3aedf6a"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df830",
+    "title": "Human In The Evening",
+    "duration": "5:20",
+    "releaseDate": "2023-02-02"
+  },
+  {
+    "_id": {
+      "$oid": "6435aad9ca8be8b1c3aedf6b"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df830",
+    "title": "All Eyes On Me",
+    "duration": "3:02",
+    "releaseDate": "2020-11-20"
+  },
+  {
+    "_id": {
+      "$oid": "6435aae7ca8be8b1c3aedf6c"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df830",
+    "title": "Something",
+    "duration": "3:19",
+    "releaseDate": "2018-08-17"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab39ca8be8b1c3aedf6d"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "With You (ft. MVE)",
+    "duration": "4:06",
+    "releaseDate": "2022-04-28"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab46ca8be8b1c3aedf6e"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Promises",
+    "duration": "3:04",
+    "releaseDate": "2018-05-14"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab51ca8be8b1c3aedf6f"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Lalala",
+    "duration": "4:27",
+    "releaseDate": "2022-06-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab61ca8be8b1c3aedf70"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Our Drive",
+    "duration": "4:17",
+    "releaseDate": "2018-06-14"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab6cca8be8b1c3aedf71"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Let You Go",
+    "duration": "3:26",
+    "releaseDate": "2019-06-24"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab7eca8be8b1c3aedf72"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Wide Awake",
+    "duration": "3:04",
+    "releaseDate": "2022-03-28"
+  },
+  {
+    "_id": {
+      "$oid": "6435ab91ca8be8b1c3aedf73"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Andromedik, Itro & Polygon - Fly",
+    "duration": "4:22",
+    "releaseDate": "2018-06-11"
+  },
+  {
+    "_id": {
+      "$oid": "6435abaaca8be8b1c3aedf74"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Light and Blue (Polygon Remix)",
+    "duration": "3:32",
+    "releaseDate": "2016-11-24"
+  },
+  {
+    "_id": {
+      "$oid": "6435abcdca8be8b1c3aedf75"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Flavour VIP",
+    "duration": "3:16",
+    "releaseDate": "2020-05-10"
+  },
+  {
+    "_id": {
+      "$oid": "6435abe7ca8be8b1c3aedf76"
+    },
+    "artist_id": "642e964dcdf80ffb4d8905fd",
+    "title": "Panda",
+    "duration": "3:46",
+    "releaseDate": "2014-11-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac49ca8be8b1c3aedf77"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "Love Wins Again",
+    "duration": "3:44",
+    "releaseDate": "2019-04-24"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac55ca8be8b1c3aedf78"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "Make It There (NCT Bootleg)",
+    "duration": "5:11",
+    "releaseDate": "2013-12-22"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac62ca8be8b1c3aedf79"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "Give You Up",
+    "duration": "3:12",
+    "releaseDate": "2019-12-05"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac6dca8be8b1c3aedf7a"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "Breathing Me In",
+    "duration": "4:28",
+    "releaseDate": "2016-12-05"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac7bca8be8b1c3aedf7b"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "Worlds Collide",
+    "duration": "3:52",
+    "releaseDate": "2020-03-12"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac86ca8be8b1c3aedf7c"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "You Wanted",
+    "duration": "4:40",
+    "releaseDate": "2023-03-08"
+  },
+  {
+    "_id": {
+      "$oid": "6435ac97ca8be8b1c3aedf7d"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df831",
+    "title": "Good Enough",
+    "duration": "3:44",
+    "releaseDate": "2020-10-01"
+  },
+  {
+    "_id": {
+      "$oid": "6435ad46ca8be8b1c3aedf7f"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "Waveline",
+    "duration": "3:24",
+    "releaseDate": "2021-05-30"
+  },
+  {
+    "_id": {
+      "$oid": "6435ad53ca8be8b1c3aedf80"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "Crystalize",
+    "duration": "4:57",
+    "releaseDate": "2020-02-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435ad63ca8be8b1c3aedf81"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "Reminiscence (ft. Roses)",
+    "duration": "3:35",
+    "releaseDate": "2021-06-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435ad70ca8be8b1c3aedf82"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "Oblivion",
+    "duration": "5:29",
+    "releaseDate": "2021-06-07"
+  },
+  {
+    "_id": {
+      "$oid": "6435ad85ca8be8b1c3aedf83"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "Out Of Love (ft. Leah Rye)",
+    "duration": "4:23",
+    "releaseDate": "2018-04-17"
+  },
+  {
+    "_id": {
+      "$oid": "6435adc9ca8be8b1c3aedf84"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df833",
+    "title": "Mayhem",
+    "duration": "3:50",
+    "releaseDate": "2023-01-18"
+  },
+  {
+    "_id": {
+      "$oid": "6435add7ca8be8b1c3aedf85"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df833",
+    "title": "Low:r, Leo Wood, Sixar - In the Moment",
+    "duration": "5:11",
+    "releaseDate": "2022-12-16"
+  },
+  {
+    "_id": {
+      "$oid": "6435ade2ca8be8b1c3aedf86"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df833",
+    "title": "Got You Close (ft. Beò)",
+    "duration": "4:49",
+    "releaseDate": "2022-12-05"
+  },
+  {
+    "_id": {
+      "$oid": "6435adf4ca8be8b1c3aedf87"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df833",
+    "title": "Beams",
+    "duration": "5:00",
+    "releaseDate": "2021-11-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435ae05ca8be8b1c3aedf88"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df833",
+    "title": "Serendipity",
+    "duration": "4:10",
+    "releaseDate": "2022-11-25"
+  },
+  {
+    "_id": {
+      "$oid": "6435ae14ca8be8b1c3aedf89"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df833",
+    "title": "Love Hearts",
+    "duration": "4:08",
+    "releaseDate": "2021-08-24"
+  },
+  {
+    "_id": {
+      "$oid": "6435ae44ca8be8b1c3aedf8a"
+    },
+    "artist_id": "642e9656cdf80ffb4d8905ff",
+    "title": "Long Way",
+    "duration": "5:01",
+    "releaseDate": "2016-11-07"
+  },
+  {
+    "_id": {
+      "$oid": "6435ae4fca8be8b1c3aedf8b"
+    },
+    "artist_id": "642e9656cdf80ffb4d8905ff",
+    "title": "Dawning",
+    "duration": "3:36",
+    "releaseDate": "2014-01-27"
+  },
+  {
+    "_id": {
+      "$oid": "6435ae5bca8be8b1c3aedf8c"
+    },
+    "artist_id": "642e9656cdf80ffb4d8905ff",
+    "title": "Help Me (ft. MVE)",
+    "duration": "4:30",
+    "releaseDate": "2018-05-18"
+  },
+  {
+    "_id": {
+      "$oid": "6435ae6dca8be8b1c3aedf8d"
+    },
+    "artist_id": "642e9656cdf80ffb4d8905ff",
+    "title": "Many Lies",
+    "duration": "5:39",
+    "releaseDate": "2013-10-31"
+  },
+  {
+    "_id": {
+      "$oid": "6435b160ca8be8b1c3aedf8e"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Flicker",
+    "duration": "5:22",
+    "releaseDate": "2022-08-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435b16fca8be8b1c3aedf8f"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Betelgeuse",
+    "duration": "5:30",
+    "releaseDate": "2022-08-04"
+  },
+  {
+    "_id": {
+      "$oid": "6435b181ca8be8b1c3aedf90"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Line Movement",
+    "duration": "6:12",
+    "releaseDate": "2022-08-07"
+  },
+  {
+    "_id": {
+      "$oid": "6435b18dca8be8b1c3aedf91"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Save Yourself",
+    "duration": "5:33",
+    "releaseDate": "2017-11-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1a1ca8be8b1c3aedf92"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Red Light",
+    "duration": "6:07",
+    "releaseDate": "2020-04-27"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1b0ca8be8b1c3aedf93"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Sakura",
+    "duration": "5:38",
+    "releaseDate": "2022-04-28"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1bcca8be8b1c3aedf94"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "More of Us (feat. Aleya Mae)",
+    "duration": "5:00",
+    "releaseDate": "2022-01-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1c9ca8be8b1c3aedf95"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "North Station",
+    "duration": "5:34",
+    "releaseDate": "2020-05-06"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1d3ca8be8b1c3aedf96"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Cosmic Gate",
+    "duration": "5:18",
+    "releaseDate": "2020-10-03"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1e1ca8be8b1c3aedf97"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Heatwave",
+    "duration": "6:26",
+    "releaseDate": "2019-10-17"
+  },
+  {
+    "_id": {
+      "$oid": "6435b1efca8be8b1c3aedf98"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Unforgettable Sunset",
+    "duration": "3:29",
+    "releaseDate": "2011-07-08"
+  },
+  {
+    "_id": {
+      "$oid": "6435b200ca8be8b1c3aedf99"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Luminescence",
+    "duration": "5:17",
+    "releaseDate": "2017-01-27"
+  },
+  {
+    "_id": {
+      "$oid": "6435b20dca8be8b1c3aedf9a"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Out Of Touch",
+    "duration": "5:55",
+    "releaseDate": "2018-10-30"
+  },
+  {
+    "_id": {
+      "$oid": "6435b217ca8be8b1c3aedf9b"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Viewpoint",
+    "duration": "5:44",
+    "releaseDate": "2020-05-25"
+  },
+  {
+    "_id": {
+      "$oid": "6435b222ca8be8b1c3aedf9c"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Imagination",
+    "duration": "5:13",
+    "releaseDate": "2019-10-22"
+  },
+  {
+    "_id": {
+      "$oid": "6435b22dca8be8b1c3aedf9d"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df836",
+    "title": "Nothing Left",
+    "duration": "5:42",
+    "releaseDate": "2020-10-06"
+  },
+  {
+    "_id": {
+      "$oid": "6435b276ca8be8b1c3aedf9e"
+    },
+    "artist_id": "642e965acdf80ffb4d890600",
+    "title": "Conscious Minds",
+    "duration": "7:26",
+    "releaseDate": "2012-04-02"
+  },
+  {
+    "_id": {
+      "$oid": "6435b28cca8be8b1c3aedf9f"
+    },
+    "artist_id": "642e965acdf80ffb4d890600",
+    "title": "Maduk & Nymfo - Crossroads",
+    "duration": "3:59",
+    "releaseDate": "2013-03-19"
+  },
+  {
+    "_id": {
+      "$oid": "6435b299ca8be8b1c3aedfa0"
+    },
+    "artist_id": "642e965acdf80ffb4d890600",
+    "title": "Maduk & Nymfo - Like This",
+    "duration": "4:52",
+    "releaseDate": "2014-05-30"
+  },
+  {
+    "_id": {
+      "$oid": "6435b2a3ca8be8b1c3aedfa1"
+    },
+    "artist_id": "642e965acdf80ffb4d890600",
+    "title": "Whenever You Need Me",
+    "duration": "5:59",
+    "releaseDate": "2013-10-04"
+  },
+  {
+    "_id": {
+      "$oid": "6435b2f4ca8be8b1c3aedfa2"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "I Got You (feat. bvd kult)",
+    "duration": "2:50",
+    "releaseDate": "2021-10-22"
+  },
+  {
+    "_id": {
+      "$oid": "6435b301ca8be8b1c3aedfa3"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "One Day",
+    "duration": "5:43",
+    "releaseDate": "2018-02-12"
+  },
+  {
+    "_id": {
+      "$oid": "6435b30fca8be8b1c3aedfa4"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "Midnight",
+    "duration": "4:40",
+    "releaseDate": "2023-01-06"
+  },
+  {
+    "_id": {
+      "$oid": "6435b352ca8be8b1c3aedfa5"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "Feel This Good",
+    "duration": "5:17",
+    "releaseDate": "2019-12-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435b362ca8be8b1c3aedfa6"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "Moment In Time",
+    "duration": "4:57",
+    "releaseDate": "2018-06-08"
+  },
+  {
+    "_id": {
+      "$oid": "6435b370ca8be8b1c3aedfa7"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "Coming Home",
+    "duration": "4:50",
+    "releaseDate": "2021-01-01"
+  },
+  {
+    "_id": {
+      "$oid": "6435b37fca8be8b1c3aedfa8"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df837",
+    "title": "Feel This Good",
+    "duration": "5:16",
+    "releaseDate": "2019-11-13"
+  },
+  {
+    "_id": {
+      "$oid": "6435b400ca8be8b1c3aedfa9"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df838",
+    "title": "The Temple",
+    "duration": "5:30",
+    "releaseDate": "2018-04-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435b40cca8be8b1c3aedfaa"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df838",
+    "title": "Revolution",
+    "duration": "5:37",
+    "releaseDate": "2013-03-09"
+  },
+  {
+    "_id": {
+      "$oid": "6435b428ca8be8b1c3aedfab"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df838",
+    "title": "Fallen Leaves",
+    "duration": "5:22",
+    "releaseDate": "2016-11-14"
+  },
+  {
+    "_id": {
+      "$oid": "6435b435ca8be8b1c3aedfac"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df838",
+    "title": "Lights Go Down",
+    "duration": "5:31",
+    "releaseDate": "2013-03-30"
+  },
+  {
+    "_id": {
+      "$oid": "6435b44dca8be8b1c3aedfad"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df838",
+    "title": "Don't Let Go",
+    "duration": "5:07",
+    "releaseDate": "2015-10-14"
+  },
+  {
+    "_id": {
+      "$oid": "6435b48cca8be8b1c3aedfae"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Moon That Never Sets",
+    "duration": "6:05",
+    "releaseDate": "2019-07-01"
+  },
+  {
+    "_id": {
+      "$oid": "6435b497ca8be8b1c3aedfaf"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Play Out",
+    "duration": "5:32",
+    "releaseDate": "2013-01-29"
+  },
+  {
+    "_id": {
+      "$oid": "6435b4aaca8be8b1c3aedfb0"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Autumn Plains",
+    "duration": "4:48",
+    "releaseDate": "2017-11-12"
+  },
+  {
+    "_id": {
+      "$oid": "6435b4b6ca8be8b1c3aedfb1"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Til You",
+    "duration": "5:41",
+    "releaseDate": "2012-10-11"
+  },
+  {
+    "_id": {
+      "$oid": "6435b4c8ca8be8b1c3aedfb2"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Alexvnder - Repose (Silence Groove Remix)",
+    "duration": "5:50",
+    "releaseDate": "2022-04-25"
+  },
+  {
+    "_id": {
+      "$oid": "6435b4d5ca8be8b1c3aedfb3"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Striker",
+    "duration": "4:33",
+    "releaseDate": "2021-12-31"
+  },
+  {
+    "_id": {
+      "$oid": "6435b4e6ca8be8b1c3aedfb4"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df839",
+    "title": "Element Late",
+    "duration": "5:42",
+    "releaseDate": "2017-10-23"
+  },
+  {
+    "_id": {
+      "$oid": "6435b54cca8be8b1c3aedfb5"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Days Away",
+    "duration": "3:52",
+    "releaseDate": "2021-03-11"
+  },
+  {
+    "_id": {
+      "$oid": "6435b555ca8be8b1c3aedfb6"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "French Fries",
+    "duration": "4:23",
+    "releaseDate": "2021-01-21"
+  },
+  {
+    "_id": {
+      "$oid": "6435b564ca8be8b1c3aedfb7"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Your Way",
+    "duration": "4:21",
+    "releaseDate": "2022-04-14"
+  },
+  {
+    "_id": {
+      "$oid": "6435b570ca8be8b1c3aedfb8"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Running",
+    "duration": "3:48",
+    "releaseDate": "2022-05-26"
+  },
+  {
+    "_id": {
+      "$oid": "6435b57dca8be8b1c3aedfb9"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Leaving",
+    "duration": "4:22",
+    "releaseDate": "2021-03-24"
+  },
+  {
+    "_id": {
+      "$oid": "6435b58aca8be8b1c3aedfba"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "In Control",
+    "duration": "4:31",
+    "releaseDate": "2022-05-26"
+  },
+  {
+    "_id": {
+      "$oid": "6435b596ca8be8b1c3aedfbb"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Let Me Out",
+    "duration": "4:04",
+    "releaseDate": "2022-05-12"
+  },
+  {
+    "_id": {
+      "$oid": "6435b5a2ca8be8b1c3aedfbc"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Is This Love",
+    "duration": "4:35",
+    "releaseDate": "2020-02-27"
+  },
+  {
+    "_id": {
+      "$oid": "6435b5b2ca8be8b1c3aedfbd"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "G.O.A.T.",
+    "duration": "4:28",
+    "releaseDate": "2022-05-19"
+  },
+  {
+    "_id": {
+      "$oid": "6435b5c2ca8be8b1c3aedfbe"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df840",
+    "title": "Sky",
+    "duration": "4:39",
+    "releaseDate": "2021-10-27"
+  },
+  {
+    "_id": {
+      "$oid": "6435b76aca8be8b1c3aedfbf"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df841",
+    "title": "Clockwise",
+    "duration": "4:58",
+    "releaseDate": "2016-07-18"
+  },
+  {
+    "_id": {
+      "$oid": "6435b778ca8be8b1c3aedfc0"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df841",
+    "title": "Transference",
+    "duration": "4:56",
+    "releaseDate": "2016-03-15"
+  },
+  {
+    "_id": {
+      "$oid": "6435b783ca8be8b1c3aedfc1"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df841",
+    "title": "Lightwave",
+    "duration": "5:16",
+    "releaseDate": "2021-06-15"
+  },
+  {
+    "_id": {
+      "$oid": "6435b795ca8be8b1c3aedfc2"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df841",
+    "title": "The Nightfall (ft. Jono McCleery)",
+    "duration": "4:30",
+    "releaseDate": "2019-04-12"
+  },
+  {
+    "_id": {
+      "$oid": "6435b7aaca8be8b1c3aedfc3"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df841",
+    "title": "Sunburst",
+    "duration": "4:33",
+    "releaseDate": "2023-03-22"
+  },
+  {
+    "_id": {
+      "$oid": "6435b7c1ca8be8b1c3aedfc4"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Vermilion",
+    "duration": "5:21",
+    "releaseDate": "2014-06-16"
+  },
+  {
+    "_id": {
+      "$oid": "6435b80cca8be8b1c3aedfc5"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Remedy ft. RIENK",
+    "duration": "4:23",
+    "releaseDate": "2023-01-13"
+  },
+  {
+    "_id": {
+      "$oid": "6435b81eca8be8b1c3aedfc6"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Closer",
+    "duration": "4:09",
+    "releaseDate": "2023-04-04"
+  },
+  {
+    "_id": {
+      "$oid": "6435b82fca8be8b1c3aedfc7"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Free (ft. Karina Ramage)",
+    "duration": "5:12",
+    "releaseDate": "2023-03-27"
+  },
+  {
+    "_id": {
+      "$oid": "6435b844ca8be8b1c3aedfc8"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Paro",
+    "duration": "4:07",
+    "releaseDate": "2021-06-23"
+  },
+  {
+    "_id": {
+      "$oid": "6435b84fca8be8b1c3aedfc9"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Underwater (ft. Susan Hoogendoorn)",
+    "duration": "4:29",
+    "releaseDate": "2023-03-04"
+  },
+  {
+    "_id": {
+      "$oid": "6435b85cca8be8b1c3aedfca"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Turn Back (feat. flowanastasia)",
+    "duration": "4:52",
+    "releaseDate": "2022-12-10"
+  },
+  {
+    "_id": {
+      "$oid": "6435b87aca8be8b1c3aedfcb"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Here You Are",
+    "duration": "5:20",
+    "releaseDate": "2023-03-24"
+  },
+  {
+    "_id": {
+      "$oid": "6435b888ca8be8b1c3aedfcc"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df842",
+    "title": "Telomic & Voicians - Night Echoes",
+    "duration": "5:00",
+    "releaseDate": "2023-01-31"
+  },
+  {
+    "_id": {
+      "$oid": "6435b8e9ca8be8b1c3aedfcd"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Second Nature",
+    "duration": "5:01",
+    "releaseDate": "2011-12-08"
+  },
+  {
+    "_id": {
+      "$oid": "6435b909ca8be8b1c3aedfce"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Maduk - Got Me Thinking (ft. Veela)",
+    "duration": "3:33",
+    "releaseDate": "2016-04-04"
+  },
+  {
+    "_id": {
+      "$oid": "6435b91cca8be8b1c3aedfcf"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Maduk - Got Me Thinking (ft. Veela)",
+    "duration": "3:33",
+    "releaseDate": "2016-04-04"
+  },
+  {
+    "_id": {
+      "$oid": "6435b936ca8be8b1c3aedfd0"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Feint - The Journey ft. Veela",
+    "duration": "4:06",
+    "releaseDate": "2011-11-30"
+  },
+  {
+    "_id": {
+      "$oid": "6435b945ca8be8b1c3aedfd1"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df829",
+    "title": "Feint - The Journey ft. Veela",
+    "duration": "4:06",
+    "releaseDate": "2011-11-30"
+  },
+  {
+    "_id": {
+      "$oid": "6435b967ca8be8b1c3aedfd2"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Restart",
+    "duration": "3:13",
+    "releaseDate": "2023-03-01"
+  },
+  {
+    "_id": {
+      "$oid": "6435b97eca8be8b1c3aedfd3"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Maduk ft. Veela - Ghost Assassin VIP",
+    "duration": "3:43",
+    "releaseDate": "2014-09-02"
+  },
+  {
+    "_id": {
+      "$oid": "6435b989ca8be8b1c3aedfd4"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df834",
+    "title": "Maduk ft. Veela - Ghost Assassin VIP",
+    "duration": "3:43",
+    "releaseDate": "2014-09-02"
+  },
+  {
+    "_id": {
+      "$oid": "6435b9b1ca8be8b1c3aedfd5"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Feint ft Veela - Vagrant",
+    "duration": "4:31",
+    "releaseDate": "2016-09-25"
+  },
+  {
+    "_id": {
+      "$oid": "6435b9caca8be8b1c3aedfd6"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df829",
+    "title": "Feint ft Veela - Vagrant",
+    "duration": "4:31",
+    "releaseDate": "2016-09-25"
+  },
+  {
+    "_id": {
+      "$oid": "6435b9deca8be8b1c3aedfd7"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df843",
+    "title": "Maduk ft Veela - Ghost Assassin",
+    "duration": "3:41",
+    "releaseDate": "2012-02-16"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba21ca8be8b1c3aedfd8"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Andromedik - Won't Let Go (ft. Voicians)",
+    "duration": "4:20",
+    "releaseDate": "2019-07-08"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba48ca8be8b1c3aedfd9"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Keep Me Under",
+    "duration": "3:24",
+    "releaseDate": "2022-07-01"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba54ca8be8b1c3aedfda"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Remember",
+    "duration": "3:45",
+    "releaseDate": "2018-04-23"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba67ca8be8b1c3aedfdb"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Survival League",
+    "duration": "4:41",
+    "releaseDate": "2016-03-18"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba75ca8be8b1c3aedfdc"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Riddle",
+    "duration": "4:07",
+    "releaseDate": "2017-04-28"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba7fca8be8b1c3aedfdd"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Mask of Joy",
+    "duration": "5:12",
+    "releaseDate": "2021-07-18"
+  },
+  {
+    "_id": {
+      "$oid": "6435ba9fca8be8b1c3aedfde"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df844",
+    "title": "Breathe",
+    "duration": "4:00",
+    "releaseDate": "2018-07-16"
+  },
+  {
+    "_id": {
+      "$oid": "643cfb3b7188291574324d1a"
+    },
+    "artist_id": "642e9651cdf80ffb4d8905fe",
+    "title": "test",
+    "duration": "2:00",
+    "releaseDate": "2020-02-20"
+  },
+  {
+    "_id": {
+      "$oid": "643d00c27188291574324d1c"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df823",
+    "title": "test",
+    "duration": "2:00",
+    "releaseDate": "2022-02-20"
+  },
+  {
+    "_id": {
+      "$oid": "643d00e37188291574324d1d"
+    },
+    "artist_id": "64233cb4bb6e1453cd1df823",
+    "title": "test",
+    "duration": "2:00",
+    "releaseDate": "2022-02-20"
+  }
+]

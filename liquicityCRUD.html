@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="X-UA-Compatible"
+      content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Liquicity - API Project v2</title>
+    <style>
+      * {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+          Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',
+          sans-serif;
+      }
+
+      body {
+        width: 70%;
+        max-width: 800px;
+        margin: auto;
+        margin-top: 50px;
+        margin-bottom: 50px;
+        background-image: url('./resources/Liquicity_Background.jpg');
+        background-size: cover;
+        background-position: center;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding-right: 10px;
+      }
+
+      div {
+        border: 2px solid black;
+        color: black;
+        background-color: hsl(193, 100%, 80%);
+        padding: 20px;
+        border-radius: 20px;
+      }
+
+      h2 {
+        margin-top: 0px;
+      }
+
+      p {
+        margin: 0;
+        padding: 0;
+      }
+
+      td:last-child {
+        color: red;
+        cursor: pointer;
+      }
+
+      input {
+        width: 300px;
+      }
+
+      #header {
+        color: white;
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        gap: 20px;
+      }
+
+      #createPanel {
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-template-rows: auto auto auto;
+        gap: 5px;
+      }
+
+      #createDiv {
+        /* visibility: hidden; */
+        display: none;
+      }
+
+      #loginDiv {
+        /* visibility: visible; */
+        display: visible;
+      }
+
+      td:last-child {
+        /* display: hidden; */
+        /* visibility: hidden; */
+        display: none;
+      }
+
+      #liquicityLogo {
+        width: 150px;
+        height: 150px;
+      }
+
+      #artistImage {
+        width: 350px;
+        height: auto;
+        grid-area: artistImage;
+        margin-left: 20px;
+      }
+
+      #createTrack {
+        position: relative;
+        cursor: pointer;
+        background-color: rgb(127, 238, 127);
+        height: 40px;
+        width: 200px;
+        color: black;
+        border: 1px solid black;
+        border-radius: 10px;
+        font-size: 15px;
+        margin-top: 10px;
+      }
+
+      #collab {
+        display: none;
+      }
+
+      .information {
+        display: flex;
+        flex-direction: row;
+      }
+
+      .artistTrackInfo {
+        grid-area: artistTrack;
+      }
+
+      .gridTracksArtist {
+        display: grid;
+        width: 100%;
+        grid-template-areas: 'artistTrack artistImage';
+        justify-content: space-between;
+        background-color: white;
+        box-shadow: 10px 20px 20px white;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      .extraInfo {
+        cursor: pointer;
+        width: 30%;
+        border: 2px solid black;
+        border-radius: 10px;
+        text-align: left;
+        padding: 20px;
+        color: black;
+        height: auto;
+      }
+
+      .extraInfo .hovered {
+        display: none;
+      }
+
+      .extraInfo:hover .hovered {
+        display: block;
+      }
+
+      .extraInfo:hover .initial {
+        display: none;
+      }
+
+      .extraInfo:hover {
+        background: hsl(145, 82%, 43%);
+        border: 2px solid black;
+        overflow: hidden;
+        color: white;
+        width: 70%;
+        height: fit-content;
+      }
+
+      @media screen and (max-width: 900px) {
+        body {
+          width: 90%;
+        }
+
+        #header {
+          flex-direction: column;
+        }
+
+        #liquicityLogo {
+          position: relative;
+          margin-left: auto;
+          margin-right: auto;
+          width: 200px;
+          height: 200px;
+        }
+      }
+    </style>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <link
+      rel="icon"
+      href="resources/Liquicity_Logo.png" />
+  </head>
+
+  <body onload="load()">
+    <header id="header">
+      <img
+        src="resources/Liquicity_Logo.png"
+        alt="Liquicity logo"
+        id="liquicityLogo" />
+      <h1>Liquicity API Project v2</h1>
+    </header>
+    <br />
+    <article class="information">
+      <p></p>
+      <br />
+      <div class="extraInfo">
+        <p class="initial">Information (hover me)</p>
+        <p class="hovered">
+          Ontwikkeld door
+          <a href="https://www.linkedin.com/in/pepijngbr/">Pepijn</a
+          ><br /><br />CRUD-applicatie gebaseerd op een zelfgemaakte REST API
+          (Node.js + Express) met MongoDB koppeling. Thema:
+          <a
+            href="https://liquicity.com/artists/"
+            target="_blank"
+            >Artists</a
+          >
+          &
+          <a
+            href="https://liquicity.com/releases/"
+            target="_blank"
+            >Tracks</a
+          >
+          van
+          <a
+            href="https://liquicity.com/"
+            target="_blank"
+            >Liquicity</a
+          >. Nieuw: gebruikers.
+        </p>
+      </div>
+    </article>
+    <br />
+    <div id="loginDiv">
+      <h2>Register/Login</h2>
+      <h3>Login</h3>
+      <element>
+        <!-- <element action="/login"> -->
+        <label for="loginEmail"
+          >Email
+          <input
+            type="text"
+            name="loginEmail"
+            id="loginEmail" /></label
+        ><br /><br />
+        <label for="loginPassword"
+          >Password
+          <input
+            type="password"
+            name="loginPassword"
+            id="loginPassword" /></label
+        ><br /><br />
+        <button
+          type="submit"
+          onclick="login()">
+          Login
+        </button>
+      </element>
+      <br /><br />
+      <h3>Register</h3>
+      <element>
+        <!-- <element action="/register"> -->
+        <label for="registerName"
+          >Name
+          <input
+            type="text"
+            name="registerName"
+            id="registerName" /></label
+        ><br /><br />
+        <label for="registerEmail"
+          >Email
+          <input
+            type="text"
+            name="registerEmail"
+            id="registerEmail" /></label
+        ><br /><br />
+        <label for="registerPassword"
+          >Password
+          <input
+            type="password"
+            id="registerPassword" /></label
+        ><br /><br />
+        <button
+          type="submit"
+          onclick="register()">
+          Register
+        </button>
+      </element>
+    </div>
+    <br />
+    <div id="createDiv">
+      <h2>Create a new Track</h2>
+      <main id="createPanel">
+        <label>Title</label
+        ><input
+          type="text"
+          id="title"
+          required />
+        <label>Duration</label
+        ><input
+          type="text"
+          id="duration"
+          required />
+        <label>Release Date</label
+        ><input
+          type="date"
+          id="releaseDate"
+          required />
+      </main>
+      <br />
+      <label
+        >Collaboration?
+        <input
+          type="checkbox"
+          id="collaboration"
+          onclick="showCollabArtists()"
+      /></label>
+      <element id="collab"></element>
+      <br />
+      <button
+        onclick="add()"
+        id="createTrack">
+        Create Track
+      </button>
+    </div>
+    <br />
+    <main class="gridTracksArtist">
+      <aside class="artistTrackInfo">
+        <label>Selected Artist: </label
+        ><select
+          id="selectArtist"
+          onchange="loadArtistTracks()"></select>
+        <br /><br />
+        <h3>Tracklist</h3>
+        <!-- Limit 6 tracks om te tonen, met de arrow buttons kun je door alle tracks heen van dat specifieke geselecteerde artist -->
+        <button
+          class="buttonArrows"
+          onclick="verlaag()">
+          &#8592;
+        </button>
+        <button
+          class="buttonArrows"
+          onclick="verhoog()">
+          &#8594;
+        </button>
+        <p>Page: <span id="pageNumber">0</span></p>
+        <br /><br />
+        <table>
+          <tr>
+            <th>Title</th>
+            <th>Duration</th>
+            <th>Release Date</th>
+          </tr>
+          <tbody id="content"></tbody>
+        </table>
+      </aside>
+      <img
+        src=""
+        alt="Selected Liquicity Artist"
+        id="artistImage" />
+    </main>
+  </body>
+  <script>
+    'use strict';
+    const apiBasis = 'http://localhost:8081/api/';
+    const apiArtists = apiBasis + 'artists';
+    const apiTracks = apiBasis + 'tracks';
+    const apiLogin = apiBasis + 'login';
+
+    // just in case als je wilt register in de future
+    const apiRegister = apiBasis + 'register';
+
+    let artists = [];
+    let tracks = [];
+    let collabArtists = [];
+    let json = null;
+    let offset = 0;
+    let access_token;
+
+    const loadArtistTracks = async () => {
+      const artist = document.querySelector('#selectArtist');
+      const artistImage = document.querySelector('#artistImage');
+      // offset = 0;
+
+      artistImage.src =
+        'resources/' + `${artist.options[artist.selectedIndex].text}.jpeg`;
+      artistImage.alt =
+        'Liquicity Artist: ' + `${artist.options[artist.selectedIndex].text}`;
+
+      console.log(
+        'Load Tracks from Artist',
+        `${artist.options[artist.selectedIndex].text}`
+      );
+      const apiArtistTracks = `${apiArtists}/${artist.value}/tracks?sort=title&limit=6&skip=${offset}`;
+      const response = await axios.get(apiArtistTracks);
+      json = await response.data;
+      show();
+      if (access_token != null) {
+        document
+          .querySelectorAll('td:last-child')
+          .forEach((el) => (el.style.display = 'inline'));
+      }
+    };
+
+    const loadArtists = async () => {
+      var collaboration = document.querySelector('#collaboration');
+
+      console.log('Load Artists');
+      const apiSortedArtists = `${apiArtists}?sort=name`;
+      const response = await axios.get(apiSortedArtists);
+      const json = await response.data;
+      let newContent = '';
+      let collabList = '';
+      json.map((el) => {
+        artists[el.id] = el.name;
+        newContent += `<option value="${el._id}">${el.name}</option>`;
+        collabList += `<p><input type="checkbox" class="collabCb" value="${el._id}" onclick="addCollabArtists('${el._id}')">${el.name}</p>`;
+      });
+      document.querySelector('#selectArtist').innerHTML = newContent;
+      document.querySelector('#collab').innerHTML = collabList;
+      console.log(artists);
+      loadArtistTracks();
+    };
+
+    const load = async () => {
+      console.log('Load Artists & Tracks');
+      resetInputs();
+      await loadArtists();
+      await loadArtistTracks();
+      show();
+    };
+
+    const show = async () => {
+      console.log('Show Tracks');
+      let tableContent = '';
+      json.map(
+        (el) =>
+          (tableContent += `
+            <tr>
+                <td>${el.title}</td>
+                <td>${el.duration}</td>
+                <td>${el.releaseDate}</td>
+                <td onclick="remove('${el._id}')"> x </td>
+            </tr>`)
+      );
+      document.querySelector('#content').innerHTML = tableContent;
+      if (access_token != null) {
+        document
+          .querySelectorAll('td:last-child')
+          .forEach((el) => (el.style.display = 'inline'));
+      }
+    };
+
+    const showCollabArtists = async () => {
+      var collaboration = document.querySelector('#collaboration');
+      var collab = document.getElementById('collab');
+
+      if (collaboration.checked == true) {
+        collab.style.display = 'block';
+        console.log('Showing Collaboration Artists');
+      } else {
+        collab.style.display = 'none';
+        console.log('Hiding Collaboration Artists');
+      }
+    };
+
+    const addCollabArtists = async (collabArtistId) => {
+      console.log('Checked Artist: ' + collabArtistId);
+      if (collabArtists.includes(collabArtistId)) {
+        for (var i = 0; i < collabArtists.length; i++) {
+          if (i == collabArtists[i]) {
+            collabArtists.splice(i, 1);
+          }
+        }
+      } else {
+        collabArtists.push(collabArtistId);
+      }
+      console.log('List Of Collaboration Arists: ' + collabArtists);
+    };
+
+    const remove = async (id) => {
+      console.log('Attempt deleting ', id);
+      const response = await axios.delete(apiTracks + '/' + id, {
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+          Authorization: access_token,
+        },
+      });
+      access_token = response.headers['authorization'];
+      console.log('Access token na het verwijderen: ' + access_token);
+      console.log('Status: ', response.status);
+      loadArtistTracks();
+      if (response.status == 204) {
+        document
+          .querySelectorAll('td:last-child')
+          .forEach((el) => (el.style.display = 'inline'));
+      }
+    };
+
+    const add = async () => {
+      const artist = document.querySelector('#selectArtist').value;
+      const title = document.querySelector('#title').value;
+      const duration = document.querySelector('#duration').value;
+      var releaseDate = document.querySelector('#releaseDate').value;
+      const collaboration = document.querySelector('#collaboration').checked;
+      console.log(collaboration);
+
+      if (title == '' && duration == '' && releaseDate == '') {
+        alert('Fill in the required information.');
+      } else {
+        if (collaboration == true) {
+          collabArtists.push(artist);
+          const jsonstring = {
+            artist_id: collabArtists,
+            title: title,
+            duration: duration,
+            releaseDate: releaseDate,
+          };
+          console.log('Add Collaboration ', jsonstring);
+          const response = await axios.post(apiTracks, jsonstring, {
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json',
+              Authorization: access_token,
+            },
+          });
+          console.log('Status: ', response.status);
+          access_token = response.headers['authorization'];
+          console.log('Access token na het toevoegen: ' + access_token);
+          resetInputs();
+        } else {
+          const jsonstring = {
+            artist_id: artist,
+            title: title,
+            duration: duration,
+            releaseDate: releaseDate,
+          };
+          console.log('Add ', jsonstring);
+          const response = await axios.post(apiTracks, jsonstring, {
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json',
+              Authorization: access_token,
+            },
+          });
+          console.log('Status: ', response.status);
+          access_token = response.headers['authorization'];
+          console.log('Access token na het toevoegen: ' + access_token);
+          resetInputs();
+        }
+        showCollabArtists();
+        loadArtistTracks();
+      }
+    };
+
+    const resetInputs = async () => {
+      document.querySelector('#title').value = '';
+      document.querySelector('#duration').value = '';
+      document.querySelector('#releaseDate').value = '';
+      document.querySelector('#collaboration').checked = false;
+      var artistsList = document.querySelectorAll('.collabCb');
+      artistsList.forEach((cArist) => (cArist.checked = false));
+      // $("input:checkbox").removeAttr("checked");
+    };
+
+    function verhoog() {
+      // if (offset <= offset) {
+      //     console.log("Offset kan niet hoger.")
+      // }
+      // else {
+      offset = offset + 6;
+      let pageNumber = offset / 6;
+      loadArtistTracks();
+      document.querySelector('#pageNumber').innerHTML = pageNumber; // hoeveelste pagina
+      console.log('Pagina: ', pageNumber);
+      console.log('Access token: ', access_token);
+      document
+        .querySelectorAll('td:last-child')
+        .forEach((el) => (el.style.display = 'inline'));
+      // }
+    }
+
+    function verlaag() {
+      if (offset == 0) {
+        console.log("Offset can't be set lower.");
+      } else {
+        offset = offset - 6;
+        let pageNumber = offset / 6;
+        loadArtistTracks();
+        document.querySelector('#pageNumber').innerHTML = pageNumber; // hoeveelste pagina
+        console.log('Pagina: ', pageNumber);
+      }
+      console.log('Access token: ', access_token);
+      document
+        .querySelectorAll('td:last-child')
+        .forEach((el) => (el.style.display = 'inline'));
+    }
+
+    const register = async () => {
+      const name = document.querySelector('#registerName').value;
+      const email = document.querySelector('#registerEmail').value;
+      const password = document.querySelector('#registerPassword').value;
+
+      const jsonstring = {
+        name: name,
+        email: email,
+        password: password,
+      };
+      const response = await axios.post(apiRegister, jsonstring, {
+        headers: {
+          'Content-Type': 'application/json',
+        },
+      });
+
+      if (response.status == 201) {
+        document.querySelector('#registerName').value = '';
+        document.querySelector('#registerEmail').value = '';
+        document.querySelector('#registerPassword').value = '';
+        alert('Succesfully registered!');
+      }
+    };
+
+    const login = async () => {
+      const email = document.querySelector('#loginEmail').value;
+      const password = document.querySelector('#loginPassword').value;
+
+      const jsonstring = {
+        email: email,
+        password: password,
+      };
+      const response = await axios.post(apiLogin, jsonstring, {
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: access_token,
+        },
+      });
+
+      if (response.status == 200) {
+        access_token = response.headers['authorization'];
+        console.log(access_token);
+        // Generate new authentication token
+        document.querySelector('#loginDiv').style.display = 'none';
+        document.querySelector('#createDiv').style.display = 'block';
+        document
+          .querySelectorAll('td:last-child')
+          .forEach((el) => (el.style.display = 'inline'));
+      }
+    };
+  </script>
+</html>

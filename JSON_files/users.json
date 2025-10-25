@@ -1,0 +1,34 @@
+[
+  {
+    "_id": {
+      "$oid": "6463bb9502bd27b3dc8f1443"
+    },
+    "name": "User1",
+    "email": "user1@gmail.com",
+    "password": "thisShouldBeAHashedPassword"
+  },
+  {
+    "_id": {
+      "$oid": "6463bb9502bd27b3dc8f1444"
+    },
+    "name": "User2",
+    "email": "user2@gmail.com",
+    "password": "thisShouldBeAHashedPassword"
+  },
+  {
+    "_id": {
+      "$oid": "6463bb9502bd27b3dc8f1445"
+    },
+    "name": "User3",
+    "email": "user3@gmail.com",
+    "password": "thisShouldBeAHashedPassword"
+  },
+  {
+    "_id": {
+      "$oid": "6463bb9502bd27b3dc8f1446"
+    },
+    "name": "User4",
+    "email": "user4@gmail.com",
+    "password": "thisShouldBeAHashedPassword"
+  }
+]
